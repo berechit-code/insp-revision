@@ -15,7 +15,7 @@ Chaque bonne réponse vaut 100 points, plus jusqu'à 100 points de bonus de rapi
 - Page statique (`index.html`, aucune installation), hébergée par GitHub Pages.
 - Les parties passent de navigateur à navigateur (WebRTC, bibliothèque PeerJS intégrée dans la page). Un serveur public de mise en relation PeerJS sert seulement à établir la connexion. Aucun serveur de jeu, aucune donnée enregistrée.
 - Si la connexion directe échoue (réseau d'entreprise ou d'école très restrictif), l'appli propose de réessayer. Un relais public (TURN) est configuré en secours, sans garantie de disponibilité.
-- 480 questions à choix multiples tirées des cartes de révision. Les mauvaises réponses sont des réponses d'autres cartes du même thème.
+- 268 questions à choix multiples tirées des cartes de révision. Les trois fausses réponses sont écrites à la main comme des variantes proches de la bonne (article voisin, date ou parties d'une décision changées, chiffre ou auteur altéré, sens inversé) : il faut être rigoureux pour trancher.
 
 ## Version précédente
 L'ancienne plateforme de révision par cartes (calendrier, streak, onglet de notes) reste disponible dans l'historique Git, au commit `65a056f`.
