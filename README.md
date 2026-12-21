@@ -18,4 +18,4 @@ Chaque bonne réponse vaut 100 points, plus jusqu'à 100 points de bonus de rapi
 - 480 questions à choix multiples tirées des cartes de révision. Les mauvaises réponses sont des réponses d'autres cartes du même thème.
 
 ## Version précédente
-L'ancienne plateforme de révision par cartes (calendrier, streak, onglet de notes) reste disponible dans l'historique Git, sous le tag `v1-revision`.
+L'ancienne plateforme de révision par cartes (calendrier, streak, onglet de notes) reste disponible dans l'historique Git, au commit `65a056f`.
